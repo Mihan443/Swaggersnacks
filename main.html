@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swagger Snacks</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Josefin Sans" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Josefin Slab" rel="stylesheet">
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Add Vue.js -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.14/dist/vue.min.js"></script>
+    
+    <!-- Add Swiper.js for the carousel -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+  </head>
+
+  <body>
+    <div class="toolbar">
+        <header>
+            <div class="search-container">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search">
+            </div>
+
+            <a href="cart.html" class="cart-link">
+                <div class="cart-container">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <p>Cart</p>
+                </div>
+            </a>
+        </header>
+    </div>
+
+    <div class="global-container">
+        <div class="logo">
+            <img src="Logo.png" alt="Swagger Snacks logo">
+        </div>
+
+        <div class="topnavbar">
+            <hr>
+            <div class="navlinks">
+                <a class="active" href="main.html">Home</a>
+                <a href="events.html">Events</a>
+                <a href="snacks.html">Snacks</a>
+                <a href="balms.html">Balms</a>
+                <a href="leash-sleeves.html">Leash Sleeves</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <hr>
+        </div>
+
+        <!-- Vue.js Carousel Section -->
+        <main id="app">
+            <div class="carousel-container">
+                <div class="swiper-container">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide" v-for="(product, index) in carouselProducts" :key="index">
+                            <div class="product">
+                                <img :src="product.image" :alt="product.name">
+                                <p>{{ product.name }}</p>
+                                <p>{{ product.price }}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Add Swiper.js navigation buttons (optional) -->
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </main>
+
+        <div class="footer">
+            <h4>Follow Us</h4>
+            <hr>
+            <a href="https://www.instagram.com/swagger.snacks/" class="instagram-link">
+                <div class="instagram-container">
+                    <i class="fa-brands fa-instagram fa-2x"></i>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <script>
+      // Vue.js Instance
+      new Vue({
+        el: '#app',
+        data: {
+          products: [
+            { name: "Bacon Biscuits", price: "$9.00", image: "snacks-a.jpg" },
+            { name: "Cheese Burger Biscuits", price: "$9.00", image: "snacks-c.jpg" },
+            { name: "One-Way Throw Stick", price: "$9.00", image: "snacks-d.jpg" },
+            { name: "Chicken Chews", price: "$8.00", image: "snacks-e.jpg" },
+            { name: "Veggie Biscuits", price: "$7.00", image: "snacks-f.jpg" }
+          ]
+        },
+
+        computed: {
+    carouselProducts() {
+        return this.products.concat(this.products);
+        }
+        },
+        mounted() {
+          // Initialize Swiper after Vue has mounted
+          this.initializeSwiper();
+        },
+        methods: {
+          initializeSwiper() {
+            const swiper = new Swiper('.swiper-container', {
+    slidesPerView: 3,
+    centeredSlides: true,
+    spaceBetween: 10,
+    loop: true,
+    autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+    },
+    navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+    },
+    pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+    }
+    });
+          }
+        }
+      });
+    </script>
+
+    <script src="index.js"></script>
+  </body>
+</html>

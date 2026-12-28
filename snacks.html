@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treats - Swagger Snackss</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+    <link href='https://fonts.googleapis.com/css?family=Josefin Sans' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Josefin Slab' rel='stylesheet'>
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div class="toolbar">
+        <header>
+            <div class="search-container">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search">
+            </div>
+            
+            <a href="cart.html" class="cart-link">
+                <div class="cart-container">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <p>Cart</p>
+                </div>
+            </a>
+        </header>
+    </div>
+
+    <div class="global-container">
+        <div class="logo">
+            <img src="Logo.png" alt="Swagger Snacks logo">
+        </div>
+
+        <div class="topnavbar">
+            <hr>
+            <div class="navlinks">
+                <a href="main.html">Home</a>
+                <a href="events.html">Events</a>
+                <a class="active" href="snacks.html">Snacks</a>
+                <a href="balms.html">Balms</a>
+                <a href="leash-sleeves.html">Leash Sleeves</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <hr>
+        </div>
+
+        <main>
+            <div class="product-header-container">
+                <h2>Snacks</h2>
+                <div class="filters-container">
+                    <div class="sort-container">
+                        <label for="sort">Sort by:</label>
+                        <select id="sort">
+                            <option value="featured">Featured</option>
+                            <option value="price-low-high">Price, low to high</option>
+                            <option value="price-high-low">Price, high to low</option>
+                            <option value="alphabetical-a-z">Alphabetically, A-Z</option>
+                            <option value="alphabetical-z-a">Alphabetically, Z-A</option>
+                            <option value="date-old-new">Date, old to new</option>
+                            <option value="date-new-old">Date, new to old</option>
+                            <option value="best-selling">Best Selling</option>
+                        </select>
+                    </div>
+                    <div class="browse-container">
+                        <label for="browse">Browse:</label>
+                        <select id="browse">
+                            <option value="all-items">All items</option>
+                            <option value="bacon">Bacon</option>
+                            <option value="cheese-burger">Cheese Burger</option>
+                            <option value="doggy-donuts">Doggy Donuts</option>
+                            <option value="one-way-throw-stick">One Way Throw Stick</option>
+                            <option value="swagger-selection">Swagger Selection</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-container">
+                <div class="product">
+                    <img src="snacks-a.jpg" alt="Bacon Biscuits">
+                    <p>Bacon Biscuits</p>
+                    <p>$9.00</p>
+                </div>
+                <div class="product">
+                    <img src="snacks-b.jpg" alt="Blueberry Banana Biscuits">
+                    <p>Blueberry Banana Biscuits</p>
+                    <p>$9.00</p>
+                </div>
+                <div class="product">
+                    <img src="snacks-c.jpg" alt="Cheese Burger Biscuits">
+                    <p>Cheese Burger Biscuits</p>
+                    <p>$9.00</p>
+                </div>
+                            <div class="product">
+                    <img src="snacks-e.jpg" alt="Chicken Chews">
+                    <p>Chicken Chews</p>
+                    <p>$8.00</p>
+                </div>
+                <div class="product">
+                    <img src="snacks-f.jpg" alt="Veggie Biscuits">
+                    <p>Veggie Biscuits</p>
+                    <p>$7.00</p>
+                </div>
+            </div>
+        </main>
+
+        <div class="footer">
+            <h4>Follow Us</h4>
+            <hr>
+            <a href="https://www.instagram.com/swagger.snacks/" class="instagram-link">
+                <div class="instagram-container">
+                    <i class="fa-brands fa-instagram fa-2x"></i>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
