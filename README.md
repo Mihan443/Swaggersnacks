@@ -9,6 +9,20 @@ SwaggerSnacks is a web development project created as part of the Computer Progr
 The website features a dog food and treats website design, with product sections, visual elements, animations, and a Contact Us page.
 Code also included back-end component for inventory management
 
+## 📸 Screenshots
+
+### Homepage
+![SwaggerSnacks Homepage](screenshots/Contact-info.png)
+
+### Products
+![Product Section](screenshots/Main-page.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/Shopping-cart.png)
+
+### Contact Us
+![Contact Us](screenshots/Contact-info.png)
+
 ## ✨ FEATURES:
 
  - Food-themed website design.
